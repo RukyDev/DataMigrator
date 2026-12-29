@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.csproj.user
+.idea/
+.vscode/
+
+# Secrets and local config
+.env
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.key
+
+# Test and coverage
+TestResults/
+coverage/
+*.trx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
